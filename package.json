@@ -1,0 +1,8 @@
+{
+  "name": "vercel-xhttp-relay",
+  "version": "2.0.0",
+  "description": "its something about relay things!",
+  "private": true,
+  "license": "MIT",
+  "type": "module"
+}
